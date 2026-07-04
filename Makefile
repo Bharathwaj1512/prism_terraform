@@ -21,6 +21,7 @@ all: init deps build install run
 deps:
 	@exit 0
 
+
 ## Build docker image
 build:
 	@make --no-print-directory docker/build
