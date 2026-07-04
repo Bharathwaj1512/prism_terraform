@@ -9,6 +9,7 @@ ENV GOROOT /usr/lib/go
 ENV GOPATH /go
 ENV PATH /go/bin:$PATH
 
+
 # Build a minimal variant binary in order to download all the required libraries and save them in a Docker layer cache
 COPY cli/build-cache /tmp
 WORKDIR /tmp/build-cache
